@@ -1,26 +1,26 @@
 class Runapi < Formula
   desc "RunAPI command-line client"
   homepage "https://runapi.ai"
-  version "0.20.0"
+  version "0.20.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/runapi-ai/cli/releases/download/v0.20.0/runapi_0.20.0_Darwin_arm64.tar.gz"
-      sha256 "ff973228077349fc62b54098af6b5a0220fe923999bd9286e2f84199b483c53b"
+      url "https://github.com/runapi-ai/cli/releases/download/v0.20.1/runapi_0.20.1_Darwin_arm64.tar.gz"
+      sha256 "a9a95221dbb11a3cc1896639b61b5ca3ad1ac0b326cc0c734e6a742db7173cc5"
     else
-      url "https://github.com/runapi-ai/cli/releases/download/v0.20.0/runapi_0.20.0_Darwin_x86_64.tar.gz"
-      sha256 "21e18f2eb0a9d6fed92fbfc159f9ef9c07e94a6cffaf45b2cf8957aa9fd8f61d"
+      url "https://github.com/runapi-ai/cli/releases/download/v0.20.1/runapi_0.20.1_Darwin_x86_64.tar.gz"
+      sha256 "1bf96d4d6a2ee0db0428d4cb3452e0e868281fa6cbcaa440786a8eb980781c4b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/runapi-ai/cli/releases/download/v0.20.0/runapi_0.20.0_Linux_arm64.tar.gz"
-      sha256 "2580effc75e26cc13e34f828afa94fd3e6abb229493bbb1cb803d7a37d909152"
+      url "https://github.com/runapi-ai/cli/releases/download/v0.20.1/runapi_0.20.1_Linux_arm64.tar.gz"
+      sha256 "02494e8de152cdb94beac946eb7241e4c278a9ab42c581eb3684d98f34f9fe62"
     else
-      url "https://github.com/runapi-ai/cli/releases/download/v0.20.0/runapi_0.20.0_Linux_x86_64.tar.gz"
-      sha256 "ace6ac090574eff21812a185d62ead96ec42b3069b51f43ae4abc0efd7bc45de"
+      url "https://github.com/runapi-ai/cli/releases/download/v0.20.1/runapi_0.20.1_Linux_x86_64.tar.gz"
+      sha256 "84108c49a72169525192317806cfd01a0951f6a420c08e8cf0212f5c82929318"
     end
   end
 
@@ -29,6 +29,6 @@ class Runapi < Formula
   end
 
   test do
-    assert_match "\"version\":\"0.20.0\"", shell_output("#{bin}/runapi version")
+    assert_match "\"version\":\"0.20.1\"", shell_output("#{bin}/runapi version")
   end
 end
